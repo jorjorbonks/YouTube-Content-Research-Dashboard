@@ -1,0 +1,2237 @@
+{
+  "kind": "youtube#searchListResponse",
+  "etag": "Z_HQG8UQQu8Re8vx1J6KXGG4ES8",
+  "nextPageToken": "CDIQAA",
+  "regionCode": "SG",
+  "pageInfo": {
+    "totalResults": 1000000,
+    "resultsPerPage": 50
+  },
+  "items": [
+    {
+      "kind": "youtube#searchResult",
+      "etag": "zXcxs815db_jphEtx5Rk1n-wJlg",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "AUKqUd_SMYA"
+      },
+      "snippet": {
+        "publishedAt": "2024-12-20T22:20:34Z",
+        "channelId": "UCPLBTgm2OAgNWKYeQrFcu5A",
+        "title": "Recurve Barebow Archery | That Recurve Archer #thatrecurvearcher #archery #shorts",
+        "description": "",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/AUKqUd_SMYA/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/AUKqUd_SMYA/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/AUKqUd_SMYA/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/AUKqUd_SMYA/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/AUKqUd_SMYA/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "That Recurve Archer",
+        "liveBroadcastContent": "none",
+        "publishTime": "2024-12-20T22:20:34Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "yPF7ppN7ZNy-7hUZEyN-RopS0QU",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "jHeRITlA1-o"
+      },
+      "snippet": {
+        "publishedAt": "2026-09-14T02:33:19Z",
+        "channelId": "UCHlAyBzndmoyXxHDrtPEcgw",
+        "title": " Hyundai Archery World Cup at Saltillo, Mexico between  Dheeraj Bommadevara and  Nakanishi Junya",
+        "description": "archery #worldarchery @WorldArcheryTV @indian.archery #india #japan @fivics_official @hoytarcheryofficial @Olympics.",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/jHeRITlA1-o/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/jHeRITlA1-o/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/jHeRITlA1-o/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/jHeRITlA1-o/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/jHeRITlA1-o/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "SANGEY ARCHERY",
+        "liveBroadcastContent": "none",
+        "publishTime": "2026-09-14T02:33:19Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "FaNaLbKOFQEui0JJ-jDeKMhCUz4",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "Rdz6O-ksWEM"
+      },
+      "snippet": {
+        "publishedAt": "2026-11-22T12:41:27Z",
+        "channelId": "UCb467UvO4jRgKxWX1oqtkzA",
+        "title": "Recurve highlights | Hangzhou 2026 Asia Cup",
+        "description": "Highlights of the recurve finals at the 2026 Asia Cup on 21 November in Hangzhou, China. More exclusive content on archery+ at ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/Rdz6O-ksWEM/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/Rdz6O-ksWEM/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/Rdz6O-ksWEM/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/Rdz6O-ksWEM/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/Rdz6O-ksWEM/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          },
+          "fhd": {
+            "url": "https://i.ytimg.com/vi/Rdz6O-ksWEM/fhddefault.jpg",
+            "width": 1920,
+            "height": 1080
+          }
+        },
+        "channelTitle": "World Archery",
+        "liveBroadcastContent": "none",
+        "publishTime": "2026-11-22T12:41:27Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "Cr84vUL_yEQ2ktCU7DCWxGDwWr0",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "5_c6K_DYpRU"
+      },
+      "snippet": {
+        "publishedAt": "2020-02-05T22:12:45Z",
+        "channelId": "UCyMcWqGkJppZ8FtLUaOeN9Q",
+        "title": "7 ESSENTIAL TIPS FOR STARTING ARCHERY - Archery 101 For Beginners",
+        "description": "How do archers shoot? What are the key things you need to know before your beginners lesson, or before you start to learn ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/5_c6K_DYpRU/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/5_c6K_DYpRU/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/5_c6K_DYpRU/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/5_c6K_DYpRU/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/5_c6K_DYpRU/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Online Archery Academy",
+        "liveBroadcastContent": "none",
+        "publishTime": "2020-02-05T22:12:45Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "frOw6Vg2tzH9f_TKUkQvgnyAvIA",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "rzj4FFi7wt8"
+      },
+      "snippet": {
+        "publishedAt": "2016-08-22T02:30:49Z",
+        "channelId": "UCTl3QQTvqHFjurroKxexy2Q",
+        "title": "Men&#39;s Archery Individual Gold Medal Match | Rio 2016 Replay",
+        "description": "Watch Milano Cortina 2026 LIVE: https://go.olympics.com/watch Re-live ALL the incredible #Paris2024 action ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/rzj4FFi7wt8/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/rzj4FFi7wt8/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/rzj4FFi7wt8/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/rzj4FFi7wt8/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/rzj4FFi7wt8/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Olympic Games",
+        "liveBroadcastContent": "none",
+        "publishTime": "2016-08-22T02:30:49Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "gEu_oJkBVafjUzULrGgTFh-DsMo",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "nOn2AN-BaOs"
+      },
+      "snippet": {
+        "publishedAt": "2026-08-25T18:00:31Z",
+        "channelId": "UCTl3QQTvqHFjurroKxexy2Q",
+        "title": "Bullseye to Gold! Archery Men&#39;s Final &amp; Shoot-Off 🎯🇰🇷 | Paris 2024",
+        "description": "Re-live #Paris2024! ➡️ https://oly.ch/3REmN8s In a breathtaking finale at Paris 2024, the Republic of Korea's Kim Woojin ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/nOn2AN-BaOs/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/nOn2AN-BaOs/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/nOn2AN-BaOs/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/nOn2AN-BaOs/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/nOn2AN-BaOs/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Olympic Games",
+        "liveBroadcastContent": "none",
+        "publishTime": "2026-08-25T18:00:31Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "vASVJy-qZoQtx3ps-LodXX6nmX0",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "TJpz-BeETUk"
+      },
+      "snippet": {
+        "publishedAt": "2026-08-26T18:00:31Z",
+        "channelId": "UCTl3QQTvqHFjurroKxexy2Q",
+        "title": "Triple Champion Lim Sihyeon! 🥇🥇🥇 Archery Women&#39;s Final | Paris 2024",
+        "description": "Re-live #Paris2024! ➡️ https://oly.ch/3REmN8s It was the Republic of Korea's day in archery as Lim Sihyeon triumphed in the ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/TJpz-BeETUk/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/TJpz-BeETUk/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/TJpz-BeETUk/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/TJpz-BeETUk/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/TJpz-BeETUk/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Olympic Games",
+        "liveBroadcastContent": "none",
+        "publishTime": "2026-08-26T18:00:31Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "BZAnj2nbxTBLbYg0ZjihuDaUAlk",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "5mn1zXnLFXA"
+      },
+      "snippet": {
+        "publishedAt": "2026-12-07T19:00:22Z",
+        "channelId": "UC5ynTJts0h9aci1OUw0pqoQ",
+        "title": "Every time I make progress in archery, something shows up 🏹😅 #archery #relatable #archerylife",
+        "description": "Every time I start making progress shooting my bow, something else shows up: shoulder pain, target panic, pressure, score ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/5mn1zXnLFXA/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/5mn1zXnLFXA/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/5mn1zXnLFXA/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/5mn1zXnLFXA/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/5mn1zXnLFXA/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "She Shoots X's",
+        "liveBroadcastContent": "none",
+        "publishTime": "2026-12-07T19:00:22Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "7OAUmVgQdLnqsR6aIrpoMEjKFos",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "cBsH3DnnZEo"
+      },
+      "snippet": {
+        "publishedAt": "2026-02-08T18:31:05Z",
+        "channelId": "UCoDfzMpmDq2hotStuDhZc7w",
+        "title": "An Archer’s Guide to Archery",
+        "description": "Happy FlexiSpot Valentine's Day Sales and pick up your favorite! Use my code \"YTE730\" to save EXTRA $30 off on the E7 Pro ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/cBsH3DnnZEo/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/cBsH3DnnZEo/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/cBsH3DnnZEo/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/cBsH3DnnZEo/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/cBsH3DnnZEo/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "blumineck",
+        "liveBroadcastContent": "none",
+        "publishTime": "2026-02-08T18:31:05Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "FVkY-iGmqDqKUo2FV_obXkfe9Rs",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "2411V4A8PG0"
+      },
+      "snippet": {
+        "publishedAt": "2026-03-04T18:30:02Z",
+        "channelId": "UCoDfzMpmDq2hotStuDhZc7w",
+        "title": "Putting the “arch” in “archery”",
+        "description": "",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/2411V4A8PG0/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/2411V4A8PG0/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/2411V4A8PG0/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/2411V4A8PG0/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/2411V4A8PG0/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "blumineck",
+        "liveBroadcastContent": "none",
+        "publishTime": "2026-03-04T18:30:02Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "q0U3IKBOZgBZBmJPKVFYj_JGNa0",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "2NbZIhvNyXs"
+      },
+      "snippet": {
+        "publishedAt": "2024-10-03T11:38:23Z",
+        "channelId": "UCTbpj4o92tObySaTUVvxOOg",
+        "title": "Recurve vs compound bow- which is more accurate? #bow #archery #compoundbow #recurvebow",
+        "description": "",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/2NbZIhvNyXs/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/2NbZIhvNyXs/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/2NbZIhvNyXs/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/2NbZIhvNyXs/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/2NbZIhvNyXs/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "BushHunter",
+        "liveBroadcastContent": "none",
+        "publishTime": "2024-10-03T11:38:23Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "AdyRKiJ96MnAZzefr18x-aDytQA",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "-ANyJgixzgw"
+      },
+      "snippet": {
+        "publishedAt": "2026-11-04T18:30:30Z",
+        "channelId": "UCoDfzMpmDq2hotStuDhZc7w",
+        "title": "Why is this bow so big?",
+        "description": "",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/-ANyJgixzgw/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/-ANyJgixzgw/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/-ANyJgixzgw/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/-ANyJgixzgw/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/-ANyJgixzgw/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "blumineck",
+        "liveBroadcastContent": "none",
+        "publishTime": "2026-11-04T18:30:30Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "BW4nyYauO2c40erSrAGkRK0bmmU",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "bRTmBvGzcSg"
+      },
+      "snippet": {
+        "publishedAt": "2026-12-05T15:30:25Z",
+        "channelId": "UCwhYXcTg6bfaQoYk6dfxpzw",
+        "title": "🏹 Mastering Traditional Archery in the Amazon @ALLINDIAVISITBYRINKU @HuertaForestalDeJaime",
+        "description": "Step into the heart of the Amazon rainforest to witness the precision of traditional hunting techniques. In this immersive sequence, ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/bRTmBvGzcSg/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/bRTmBvGzcSg/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/bRTmBvGzcSg/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/bRTmBvGzcSg/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/bRTmBvGzcSg/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "ALL INDIA VISIT BY RINKU",
+        "liveBroadcastContent": "none",
+        "publishTime": "2026-12-05T15:30:25Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "s5FAJ4plODnO_ub5WRU8bFctKzY",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "XGYiOfU4sDQ"
+      },
+      "snippet": {
+        "publishedAt": "2023-04-03T23:00:10Z",
+        "channelId": "UCmsKw9Lt0g1Fezt-trmQK-Q",
+        "title": "4 Different Ways to Shoot a Bow",
+        "description": "4 different styles of shooting a barebow. Follow the : instagram.com/@tickleoutdoors #archery #archer #mongolianarchery ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/XGYiOfU4sDQ/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/XGYiOfU4sDQ/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/XGYiOfU4sDQ/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/XGYiOfU4sDQ/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/XGYiOfU4sDQ/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Tickle Outdoors",
+        "liveBroadcastContent": "none",
+        "publishTime": "2023-04-03T23:00:10Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "Vx7UwO0OcL6BCHa2y6yIfKTiXQE",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "Lmm_t5Gq9eY"
+      },
+      "snippet": {
+        "publishedAt": "2026-07-31T17:30:30Z",
+        "channelId": "UCoDfzMpmDq2hotStuDhZc7w",
+        "title": "Shooting through 12 axes! #theodyssey",
+        "description": "here's my attempt at the legendary suitor challenge from The Odyssey (don't try this at home!) Watch The Odyssey in cinemas now ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/Lmm_t5Gq9eY/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/Lmm_t5Gq9eY/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/Lmm_t5Gq9eY/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/Lmm_t5Gq9eY/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/Lmm_t5Gq9eY/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "blumineck",
+        "liveBroadcastContent": "none",
+        "publishTime": "2026-07-31T17:30:30Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "X4qq9LUZLutzBTnuLYMejymM8wo",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "M_12j1HqqHA"
+      },
+      "snippet": {
+        "publishedAt": "2026-10-01T18:29:34Z",
+        "channelId": "UChnmacXvOVg2kn1zWFTdc9w",
+        "title": "Trying to draw a 180lbs Yew War Bow",
+        "description": "Featuring the legendary @NorthWolfBowman ￼ - #medieval #archery #longbow #bowandarrow #robinhood.",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/M_12j1HqqHA/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/M_12j1HqqHA/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/M_12j1HqqHA/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/M_12j1HqqHA/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/M_12j1HqqHA/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "𝕽𝖔𝖇𝖎𝖓 𝕳𝖔𝖔𝖉",
+        "liveBroadcastContent": "none",
+        "publishTime": "2026-10-01T18:29:34Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "aV9qE9Lrat5ci1XFR18Kdu9W-Rc",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "ABBbiqxP_ag"
+      },
+      "snippet": {
+        "publishedAt": "2026-08-07T11:00:32Z",
+        "channelId": "UCb467UvO4jRgKxWX1oqtkzA",
+        "title": "Marcus D&#39;Almeida (Brazil) v Brady Ellison (USA) | Match | 2026 Pan American Championships",
+        "description": "Complete match of the recurve men semifinal between Marcus D'Almeida (Brazil) and Brady Ellison (USA) at the 2026 Pan ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/ABBbiqxP_ag/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/ABBbiqxP_ag/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/ABBbiqxP_ag/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/ABBbiqxP_ag/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/ABBbiqxP_ag/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          },
+          "fhd": {
+            "url": "https://i.ytimg.com/vi/ABBbiqxP_ag/fhddefault.jpg",
+            "width": 1920,
+            "height": 1080
+          }
+        },
+        "channelTitle": "World Archery",
+        "liveBroadcastContent": "none",
+        "publishTime": "2026-08-07T11:00:32Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "LiDY2x8OX7ho3DvSLpPDocY84ZQ",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "19yo1ywLei8"
+      },
+      "snippet": {
+        "publishedAt": "2026-12-05T07:49:19Z",
+        "channelId": "UCPIU9zO-ps0g20xUXatbJ2A",
+        "title": "Dedication Meets Talent! Young Archers Practice #shorts",
+        "description": "Watch Akshita Singh and Vijay Singh showcasing their dedication, focus and amazing skills during archery practice! Every ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/19yo1ywLei8/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/19yo1ywLei8/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/19yo1ywLei8/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/19yo1ywLei8/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/19yo1ywLei8/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Archer_Akshita",
+        "liveBroadcastContent": "none",
+        "publishTime": "2026-12-05T07:49:19Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "eftqglQx1BEYSZPCEdweqgzEca0",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "IaGj-7lNdNY"
+      },
+      "snippet": {
+        "publishedAt": "2026-12-02T12:30:06Z",
+        "channelId": "UCHlAyBzndmoyXxHDrtPEcgw",
+        "title": "한국.한국 대 인도 | KOREA VS INDIA | World Archery Gold Medal Match ",
+        "description": "한국 대 인도 #korea #india #archery @WorldArcheryTV @hoytarcheryofficial @fivics_official @indian.archery @Olympics ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/IaGj-7lNdNY/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/IaGj-7lNdNY/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/IaGj-7lNdNY/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/IaGj-7lNdNY/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/IaGj-7lNdNY/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          },
+          "fhd": {
+            "url": "https://i.ytimg.com/vi/IaGj-7lNdNY/fhddefault.jpg",
+            "width": 1920,
+            "height": 1080
+          }
+        },
+        "channelTitle": "SANGEY ARCHERY",
+        "liveBroadcastContent": "none",
+        "publishTime": "2026-12-02T12:30:06Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "jwahT6sCRJ9Cxy_Xf9anwBg-1tY",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "0ZVjt9ojCxU"
+      },
+      "snippet": {
+        "publishedAt": "2024-08-09T15:11:19Z",
+        "channelId": "UCx_jiBrlWVZ_ZoAm71yQx3w",
+        "title": "Olympics Viral Korean Archery Goddess Tzuyu is in fact a K-pop singer ! Read Comment for details.",
+        "description": "Famous & Beautiful, Pretty & Cute; K-Pop singer Chou Tzuyu of South Korean girl group 'TWICE' was mistaken for an Olympic ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/0ZVjt9ojCxU/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/0ZVjt9ojCxU/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/0ZVjt9ojCxU/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/0ZVjt9ojCxU/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/0ZVjt9ojCxU/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Digital Diaries",
+        "liveBroadcastContent": "none",
+        "publishTime": "2024-08-09T15:11:19Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "St04Wwl2sz5weWwGDu9ZQ2vPh6E",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "k0aI1p-p5_4"
+      },
+      "snippet": {
+        "publishedAt": "2026-01-25T02:46:02Z",
+        "channelId": "UCLodeISZGq7rmkz83PdsCBw",
+        "title": "🔴 LIVE 2026 Lancaster Archery Classic | Saturday Finals Matches",
+        "description": "Finals matches at the 2026 Lancaster Archery Classic here at Spooky Nook Sports in Manheim, Pa. (For the second steam, visit ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/k0aI1p-p5_4/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/k0aI1p-p5_4/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/k0aI1p-p5_4/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/k0aI1p-p5_4/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/k0aI1p-p5_4/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Lancaster Archery Supply",
+        "liveBroadcastContent": "none",
+        "publishTime": "2026-01-25T02:46:02Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "J5k7AEaUA1L3RNSj-R7G7YTyXz0",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "zFleLL5zlaI"
+      },
+      "snippet": {
+        "publishedAt": "2021-12-21T18:00:17Z",
+        "channelId": "UCHJuQZuzapBh-CuhRYxIZrg",
+        "title": "Traditional Archery Expert Rates 10 Archery Scenes In Movies And TV | How Real Is It? | Insider",
+        "description": "Archery expert Grizzly Jim looks at 10 bow-and-arrow scenes from popular TV shows and movies and rates them based on ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/zFleLL5zlaI/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/zFleLL5zlaI/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/zFleLL5zlaI/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/zFleLL5zlaI/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/zFleLL5zlaI/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Insider",
+        "liveBroadcastContent": "none",
+        "publishTime": "2021-12-21T18:00:17Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "IAAxJ8Eo_awNIAwlsXtDwF9Kuxw",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "wnSBLnw2pCY"
+      },
+      "snippet": {
+        "publishedAt": "2025-05-15T17:30:28Z",
+        "channelId": "UCoDfzMpmDq2hotStuDhZc7w",
+        "title": "What does shooting heavy bows do to your body?",
+        "description": "",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/wnSBLnw2pCY/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/wnSBLnw2pCY/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/wnSBLnw2pCY/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/wnSBLnw2pCY/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/wnSBLnw2pCY/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "blumineck",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-05-15T17:30:28Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "JBChYT8gTfhSwn0zM_6Y7-MShP0",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "WZGB2K3ukUw"
+      },
+      "snippet": {
+        "publishedAt": "2025-01-02T18:30:23Z",
+        "channelId": "UCoDfzMpmDq2hotStuDhZc7w",
+        "title": "Please don’t do this with bows!",
+        "description": "",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/WZGB2K3ukUw/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/WZGB2K3ukUw/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/WZGB2K3ukUw/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/WZGB2K3ukUw/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/WZGB2K3ukUw/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "blumineck",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-01-02T18:30:23Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "G-zlVsqnG7nCwD9Tx9xPaDJNIyw",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "JkfJYupCO20"
+      },
+      "snippet": {
+        "publishedAt": "2026-09-06T18:00:15Z",
+        "channelId": "UCTl3QQTvqHFjurroKxexy2Q",
+        "title": "Team Korea&#39;s Perfect Sweep! 🏹🇰🇷 | Men&#39;s Team Final | Archery at Paris 2024",
+        "description": "Re-live #Paris2024! ➡️ https://oly.ch/3REmN8s The Republic of Korea won the gold medal with a victory over France in the ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/JkfJYupCO20/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/JkfJYupCO20/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/JkfJYupCO20/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/JkfJYupCO20/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/JkfJYupCO20/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Olympic Games",
+        "liveBroadcastContent": "none",
+        "publishTime": "2026-09-06T18:00:15Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "lOtG7mKaTlM8HhsWCRyP5FxA5QY",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "JG74tDYxzWw"
+      },
+      "snippet": {
+        "publishedAt": "2025-08-17T17:30:04Z",
+        "channelId": "UCoDfzMpmDq2hotStuDhZc7w",
+        "title": "Historical vs modern archery",
+        "description": "",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/JG74tDYxzWw/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/JG74tDYxzWw/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/JG74tDYxzWw/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/JG74tDYxzWw/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/JG74tDYxzWw/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "blumineck",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-08-17T17:30:04Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "xH-AilnkrMGbYMA7-3sG7X86AlE",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "_snnKw-EywM"
+      },
+      "snippet": {
+        "publishedAt": "2022-09-24T14:00:51Z",
+        "channelId": "UCRijo3ddMTht_IHyNSNXpNQ",
+        "title": "Archery World Records",
+        "description": "Our most INSANE world records yet!! Special thanks to Bass Pro Shops for sponsoring this video! Head to http://basspro.com/ for ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/_snnKw-EywM/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/_snnKw-EywM/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/_snnKw-EywM/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/_snnKw-EywM/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/_snnKw-EywM/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Dude Perfect",
+        "liveBroadcastContent": "none",
+        "publishTime": "2022-09-24T14:00:51Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "x-w57c63C9u1HuJZpj2LUNhTFj4",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "tg4if0658qo"
+      },
+      "snippet": {
+        "publishedAt": "2026-08-22T17:45:03Z",
+        "channelId": "UC6ktP3PLU5sAJxN9Rb0TALg",
+        "title": "How Powerful are Compound Bows?",
+        "description": "Join Freecash today by clicking on the link https://bit.ly/4xhFeil and enjoy an extra $10 on your first offer! - How Dangerous are ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/tg4if0658qo/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/tg4if0658qo/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/tg4if0658qo/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/tg4if0658qo/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/tg4if0658qo/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          },
+          "fhd": {
+            "url": "https://i.ytimg.com/vi/tg4if0658qo/fhddefault.jpg",
+            "width": 1920,
+            "height": 1080
+          }
+        },
+        "channelTitle": "Mike Shake",
+        "liveBroadcastContent": "none",
+        "publishTime": "2026-08-22T17:45:03Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "E3GC54ZSxEl-6sothoGVh41Ojt0",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "SNS2GdN4De0"
+      },
+      "snippet": {
+        "publishedAt": "2024-10-27T18:30:22Z",
+        "channelId": "UCoDfzMpmDq2hotStuDhZc7w",
+        "title": "My favourite historical archer (sort of)!",
+        "description": "Found in the crypt of the church of the nativity in Prague, this painting is dated to 1663 and shows a skeleton using what could ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/SNS2GdN4De0/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/SNS2GdN4De0/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/SNS2GdN4De0/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/SNS2GdN4De0/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/SNS2GdN4De0/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "blumineck",
+        "liveBroadcastContent": "none",
+        "publishTime": "2024-10-27T18:30:22Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "_5ZPVxtI6c9Jq9wCVD3BHCh2bXM",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "Q_S5K4yhenU"
+      },
+      "snippet": {
+        "publishedAt": "2026-09-30T17:30:35Z",
+        "channelId": "UCoDfzMpmDq2hotStuDhZc7w",
+        "title": "Archer vs Viral Archery “trick”",
+        "description": "",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/Q_S5K4yhenU/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/Q_S5K4yhenU/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/Q_S5K4yhenU/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/Q_S5K4yhenU/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/Q_S5K4yhenU/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "blumineck",
+        "liveBroadcastContent": "none",
+        "publishTime": "2026-09-30T17:30:35Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "s0T40WgCnxWr_ol2LR_rTY2AMaM",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "usy9UEfnK9c"
+      },
+      "snippet": {
+        "publishedAt": "2026-10-19T17:30:08Z",
+        "channelId": "UCoDfzMpmDq2hotStuDhZc7w",
+        "title": "Is this reverse grip archery?",
+        "description": "",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/usy9UEfnK9c/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/usy9UEfnK9c/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/usy9UEfnK9c/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/usy9UEfnK9c/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/usy9UEfnK9c/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "blumineck",
+        "liveBroadcastContent": "none",
+        "publishTime": "2026-10-19T17:30:08Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "j5RRgiNjwdkuKtsdS2qAeXKcipE",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "hhTSBoenKb8"
+      },
+      "snippet": {
+        "publishedAt": "2024-08-26T15:28:39Z",
+        "channelId": "UCa_cjfWzjRiKGQlPHrKtv1g",
+        "title": "How to make paper bow and arrows l archery craft  #archery  #origami #diy",
+        "description": "How to make paper bow and arrows l archery craft #archery #origami #diy paper bow and arrow paper bow and arrow easy paper ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/hhTSBoenKb8/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/hhTSBoenKb8/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/hhTSBoenKb8/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/hhTSBoenKb8/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/hhTSBoenKb8/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Obrayomatic Craft & Art",
+        "liveBroadcastContent": "none",
+        "publishTime": "2024-08-26T15:28:39Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "Lr2nTFWlvWgjk4yx7IFvisHI1F8",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "R-UpShyNz3E"
+      },
+      "snippet": {
+        "publishedAt": "2024-12-15T18:30:17Z",
+        "channelId": "UCoDfzMpmDq2hotStuDhZc7w",
+        "title": "Fantasy bows that WOULDN&#39;T work in real life",
+        "description": "",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/R-UpShyNz3E/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/R-UpShyNz3E/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/R-UpShyNz3E/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/R-UpShyNz3E/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/R-UpShyNz3E/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "blumineck",
+        "liveBroadcastContent": "none",
+        "publishTime": "2024-12-15T18:30:17Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "IOFsolf0EW7w1J6-NenvoYMJIWQ",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "Qd_ZAUhrK5M"
+      },
+      "snippet": {
+        "publishedAt": "2025-07-12T11:00:54Z",
+        "channelId": "UC5PYHgAzJ1wLEidB58SK6Xw",
+        "title": "Can Blippi Hit the Archery Target? 🏕️ - Blippi the Hero | Outdoor Playground Treetop Fun",
+        "description": "Blippi's staying at Camp Killoqua. He's so excited to try all the activities the camp has planned today. Blippi tries the high-ropes ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/Qd_ZAUhrK5M/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/Qd_ZAUhrK5M/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/Qd_ZAUhrK5M/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/Qd_ZAUhrK5M/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/Qd_ZAUhrK5M/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Blippi - Educational Videos for Kids",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-07-12T11:00:54Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "NgGXSh4lqM-70saxiMRlGY1K-jk",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "e2LN00LPwM0"
+      },
+      "snippet": {
+        "publishedAt": "2025-05-11T17:30:17Z",
+        "channelId": "UCoDfzMpmDq2hotStuDhZc7w",
+        "title": "Comparing Different Power Bows",
+        "description": "",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/e2LN00LPwM0/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/e2LN00LPwM0/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/e2LN00LPwM0/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/e2LN00LPwM0/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/e2LN00LPwM0/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "blumineck",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-05-11T17:30:17Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "PmRPmIs8aUeGkBBYisZu6wAlXgU",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "pjEY5smsh0Q"
+      },
+      "snippet": {
+        "publishedAt": "2025-06-24T14:15:07Z",
+        "channelId": "UCtw4gixbKgicHy4rEQkDVVQ",
+        "title": "Learning Archery Part 2",
+        "description": "Connect with me on Instagram - https://www.instagram.com/drishtiispeaks/ Subscribe to my main YouTube channel ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/pjEY5smsh0Q/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/pjEY5smsh0Q/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/pjEY5smsh0Q/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/pjEY5smsh0Q/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/pjEY5smsh0Q/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Drishti Sharma Shorts",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-06-24T14:15:07Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "wfZt4KEnQ6wAe8YNFgbEtbh37xw",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "0Lythy9iY94"
+      },
+      "snippet": {
+        "publishedAt": "2026-07-22T17:30:32Z",
+        "channelId": "UCoDfzMpmDq2hotStuDhZc7w",
+        "title": "How hard is it to string a bow? #theodyssey",
+        "description": "",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/0Lythy9iY94/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/0Lythy9iY94/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/0Lythy9iY94/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/0Lythy9iY94/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/0Lythy9iY94/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "blumineck",
+        "liveBroadcastContent": "none",
+        "publishTime": "2026-07-22T17:30:32Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "nfxODlWq7xyfogRTKMya4cosF0M",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "RncvneZvMJI"
+      },
+      "snippet": {
+        "publishedAt": "2026-05-19T11:00:06Z",
+        "channelId": "UCb467UvO4jRgKxWX1oqtkzA",
+        "title": "India v China | Match | 2026 Archery World Cup",
+        "description": "Condensed footage of the recurve women's team gold medal match between India (India) and China (China) at the 2026 Hyundai ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/RncvneZvMJI/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/RncvneZvMJI/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/RncvneZvMJI/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/RncvneZvMJI/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/RncvneZvMJI/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          },
+          "fhd": {
+            "url": "https://i.ytimg.com/vi/RncvneZvMJI/fhddefault.jpg",
+            "width": 1920,
+            "height": 1080
+          }
+        },
+        "channelTitle": "World Archery",
+        "liveBroadcastContent": "none",
+        "publishTime": "2026-05-19T11:00:06Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "qXjYse7aPiJ4e0RRQ2ezcCafxck",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "x7my8geDI5U"
+      },
+      "snippet": {
+        "publishedAt": "2026-11-08T15:58:13Z",
+        "channelId": "UC0XE2Ah_HDMctXOE_Y4f0Jw",
+        "title": "The most satisfying shot you&#39;ll see today 🏹 #satisfying #archery #trending #shorts",
+        "description": "not a single miss in this whole video the last guy made me rewatch it like 5 times which shot was the best? credits: #1 IG: ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/x7my8geDI5U/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/x7my8geDI5U/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/x7my8geDI5U/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/x7my8geDI5U/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/x7my8geDI5U/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Clutch Ranks",
+        "liveBroadcastContent": "none",
+        "publishTime": "2026-11-08T15:58:13Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "0nQb99uznQLHeyYtGIrG6DRd5MM",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "3YYfOEMXP08"
+      },
+      "snippet": {
+        "publishedAt": "2023-04-01T13:45:00Z",
+        "channelId": "UCOLE9sefMl1AaytbN_D6M7Q",
+        "title": "Archery For Beginners 27 Important Things To Know",
+        "description": "https://kramerammonsarchery.com/ Check out the Company I started! Thanks for the big support; it means the world to me!",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/3YYfOEMXP08/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/3YYfOEMXP08/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/3YYfOEMXP08/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/3YYfOEMXP08/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/3YYfOEMXP08/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Kazden Ammons",
+        "liveBroadcastContent": "none",
+        "publishTime": "2023-04-01T13:45:00Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "6K6Hre7bLtw4OnvWFZUnkdmUTCM",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "Gx1VKjeprxY"
+      },
+      "snippet": {
+        "publishedAt": "2026-11-19T09:22:26Z",
+        "channelId": "UCH0Yh7-HyXzqGIh46MLGV6g",
+        "title": "Ranking Craziest Archery Trick Shots 🏹",
+        "description": "Which archery shot was the craziest? #1 hit a bullseye mid-spin [Clips] 6 @bodine.x ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/Gx1VKjeprxY/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/Gx1VKjeprxY/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/Gx1VKjeprxY/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/Gx1VKjeprxY/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/Gx1VKjeprxY/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Wild Podium",
+        "liveBroadcastContent": "none",
+        "publishTime": "2026-11-19T09:22:26Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "1zSnG1uGu0Bw3-Djdo5PNrmtPVw",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "32p0csNvztY"
+      },
+      "snippet": {
+        "publishedAt": "2026-08-12T22:41:30Z",
+        "channelId": "UCNRNjMuIPaMAEUMVK0Zc_aQ",
+        "title": "This Is How Odysseus Strung His Bow and Why You Shouldn&#39;t #shorts #archery",
+        "description": "I'm honestly surprised it lasted that long with all the other suitors trying it. #theodyssey #bowandarrow #archery #odysseus ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/32p0csNvztY/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/32p0csNvztY/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/32p0csNvztY/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/32p0csNvztY/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/32p0csNvztY/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Inspired Cosplay",
+        "liveBroadcastContent": "none",
+        "publishTime": "2026-08-12T22:41:30Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "E7MRar4hBi5S1TSv5L78c9jDPNE",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "ym30Sli5cEs"
+      },
+      "snippet": {
+        "publishedAt": "2026-11-09T15:00:09Z",
+        "channelId": "UCB_SGhvyXpMRfmJnn03Klkw",
+        "title": "Why Archers NEVER Shoot Without This! 🏹 #usa",
+        "description": "shorts #archers.",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/ym30Sli5cEs/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/ym30Sli5cEs/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/ym30Sli5cEs/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/ym30Sli5cEs/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/ym30Sli5cEs/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Noble Deeds",
+        "liveBroadcastContent": "none",
+        "publishTime": "2026-11-09T15:00:09Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "09WedMnDlEZnRg_RD0P4kffDNRY",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "GlSI1btBDy8"
+      },
+      "snippet": {
+        "publishedAt": "2025-01-29T23:00:24Z",
+        "channelId": "UCLMXmJrWQM0BsvzgcADND-g",
+        "title": "Close range perfect shot with BOW!",
+        "description": "",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/GlSI1btBDy8/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/GlSI1btBDy8/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/GlSI1btBDy8/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/GlSI1btBDy8/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/GlSI1btBDy8/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Bow Only Shorts",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-01-29T23:00:24Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "Bf968Hrb1OvLk49XD6dHhQdIeUs",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "vve891dUdzk"
+      },
+      "snippet": {
+        "publishedAt": "2025-02-27T18:31:01Z",
+        "channelId": "UCoDfzMpmDq2hotStuDhZc7w",
+        "title": "What’s so difficult about stringing a bow? #theodyssey",
+        "description": "",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/vve891dUdzk/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/vve891dUdzk/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/vve891dUdzk/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/vve891dUdzk/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/vve891dUdzk/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "blumineck",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-02-27T18:31:01Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "4kd2g9aKOazwWlsaM9O2U-oxXNU",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "12ep4IIdIHg"
+      },
+      "snippet": {
+        "publishedAt": "2023-04-25T18:31:37Z",
+        "channelId": "UCoDfzMpmDq2hotStuDhZc7w",
+        "title": "What&#39;s with all the skinny archers?",
+        "description": "I love this trope for obvious reasons, but it's not always gonna fit the character!",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/12ep4IIdIHg/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/12ep4IIdIHg/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/12ep4IIdIHg/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/12ep4IIdIHg/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/12ep4IIdIHg/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "blumineck",
+        "liveBroadcastContent": "none",
+        "publishTime": "2023-04-25T18:31:37Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "U-e6iQ-Qc3Cv6FPZ6mY19esBcJg",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "W6UTIg069zk"
+      },
+      "snippet": {
+        "publishedAt": "2026-07-06T16:16:05Z",
+        "channelId": "UCZM8kLwPeQXa_Pdzs2fEcvw",
+        "title": "What type of release do you use? #archery",
+        "description": "",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/W6UTIg069zk/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/W6UTIg069zk/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/W6UTIg069zk/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/W6UTIg069zk/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/W6UTIg069zk/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Ty Jordan",
+        "liveBroadcastContent": "none",
+        "publishTime": "2026-07-06T16:16:05Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "umxJjFO-9qyh6rxAktZ6rBY2NYE",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "sdL1abp2lEA"
+      },
+      "snippet": {
+        "publishedAt": "2026-07-20T17:30:20Z",
+        "channelId": "UCoDfzMpmDq2hotStuDhZc7w",
+        "title": "This trick shot feels illegal…",
+        "description": "",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/sdL1abp2lEA/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/sdL1abp2lEA/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/sdL1abp2lEA/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/sdL1abp2lEA/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/sdL1abp2lEA/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "blumineck",
+        "liveBroadcastContent": "none",
+        "publishTime": "2026-07-20T17:30:20Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "zdcd3zjhhcJmUtxhGzegq7yLTzQ",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "XNm-H0hRPf8"
+      },
+      "snippet": {
+        "publishedAt": "2026-10-08T09:30:19Z",
+        "channelId": "UCrs3KcEPPiJupFoFpuPeLSg",
+        "title": "Traditional Brown Bear Bow Hunting #bowhunting #bearhunting",
+        "description": "",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/XNm-H0hRPf8/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/XNm-H0hRPf8/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/XNm-H0hRPf8/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/XNm-H0hRPf8/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/XNm-H0hRPf8/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "KS OUTDOOR ",
+        "liveBroadcastContent": "none",
+        "publishTime": "2026-10-08T09:30:19Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "vD7CLiO-J4aXXQmf0Ll9X-FNaaE",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "AvOTG4WQt3Q"
+      },
+      "snippet": {
+        "publishedAt": "2024-10-09T15:26:34Z",
+        "channelId": "UCTMIVn7v9e2r0tOr2cI2v5w",
+        "title": "Greatest Archery Shot Of All Time!?😳🤯 #archery #beastbroadheads #accurate #crazy #slowmotion",
+        "description": "beastbroadheads #beastarchery #beastarcheryllc #bowmararchery #beastbroadhead.",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/AvOTG4WQt3Q/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/AvOTG4WQt3Q/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/AvOTG4WQt3Q/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/AvOTG4WQt3Q/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/AvOTG4WQt3Q/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Bowmar Bowhunting",
+        "liveBroadcastContent": "none",
+        "publishTime": "2024-10-09T15:26:34Z"
+      }
+    }
+  ]
+}
