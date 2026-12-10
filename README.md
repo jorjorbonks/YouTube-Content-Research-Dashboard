@@ -3,7 +3,7 @@ YouTube Content Research Dashboard
 ==================================
 
 Explore a sample of public YouTube videos for a search term such as
-"Archery". The project uses Python to collect video metadata and Streamlit
+"Archery". This 95% vibe coded project uses Python to collect video metadata and Streamlit
 to compare publishing activity, views, and engagement across the results.
 
 Project files
@@ -11,91 +11,75 @@ Project files
 
 Extract_Data.py            Collects search results and video details.
 Streamlit_Dashboard.py     Loads the saved data and displays the dashboard.
-youtube_archery.json       Generated data snapshot for the default query.
+youtube_archery.json       Generated data snapshot for the example query.
 
-If your dashboard script is named youtube_dashboard.py, use that filename
-in the launch command below.
 
-1. Set up Python
+
+1. Install all the python libraries
 ----------------
 
-Open PowerShell in the project folder and run:
-
-    py -m venv .venv
-    .\.venv\Scripts\python.exe -m pip install google-api-python-client streamlit pandas altair isodate
-
-Use the same Python executable for installation, extraction, and dashboard
-commands. If you use VS Code's Run button, select the project's .venv
-interpreter. If you already have a working Python environment, you can use
-its executable in place of .\.venv\Scripts\python.exe.
+pandas
+json
+googleapiclient.discovery
+pathlib
+html
+isodate
+streamlit
+altair
 
 2. Collect a dataset
 --------------------
 
-Create or select a Google Cloud project, enable YouTube Data API v3, and
-create an API key. Keep the real key out of source code and GitHub.
+a) Create or select a Google Cloud project, enable YouTube Data API v3, and
+create a FREE API key. DO NOT SHARE your API key publicly. 
 
-To read the key from the environment, use these lines in Extract_Data.py
-in place of a hardcoded API_KEY value:
+b) Open Extract_Data.py and change line 6 with your own API key
 
-    import os
-    API_KEY = os.environ["get_your_own_key"]
+API_KEY = 'get_your_own_key' 
 
-Set the key in the same PowerShell window and then run the extractor:
+c) In line 12, replace "Archery" with the search word(s) you want to explore
+(e.g. "Travel blogs", "Fencing", "Minecraft")
 
-    $env:get_your_own_key = '<your YouTube API key>'
-    .\.venv\Scripts\python.exe Extract_Data.py
+q="Archery", # Key word to search videos/shorts
 
-Change the q argument in Extract_Data.py to research another topic.
-The current search setup requests up to 50 results on its first page.
-The extractor uses each result's video ID to fetch duration, views,
-likes, and comment counts, then saves the combined response as JSON.
-The comment count measures discussion volume. Reading the comments
-themselves requires a separate API request.
+d) The current setup only produces the top 50 videos from your search word(s).
+Change the number in line 14 to your desired value.
+Preferably in multiples of 50 to maximise quota usage.
+
+maxResults=50
+
+NOTE!!! The free youtube API key has a daily quota limit. 
+You can extract an estimated maximum 5,000 videos a day.
 
 3. Open the dashboard
 ---------------------
 
-    .\.venv\Scripts\python.exe -m streamlit run Streamlit_Dashboard.py
+How I do it (Not the most efficient)
+Open Streamlit_Dashboard.py with an IDE(VS Code)
 
-Open the local URL printed in the terminal. Place youtube_archery.json
-beside the dashboard script to load it automatically, or upload a
-compatible JSON file from the sidebar. If you already have a snapshot,
-you can launch the dashboard without an API key or another API request.
+In the terminal, run the line below
+py -m streamlit.web.cli run Streamlit_Dashboard.py
+
+
 
 Dashboard features
 ------------------
 
-- Search video titles and select channels. Set minimum views, likes,
-  comments, or duration in seconds. A minimum of zero disables that filter.
+- Search video titles and select channels. Set minimum views/likes. A minimum of zero disables that filter.
+
 - Compare monthly upload counts with the average lifetime views per day
-  for the videos published each month. Each video with a view count
-  contributes one views-per-day value to its month's average.
+  for the videos published each month. 
+  
 - See the channels most represented in the filtered results.
-- Use the progress bar to see what share of known views in the loaded
+
+- See what share of known views in the loaded
   dataset comes from the filtered selection.
+
 - Review titles, publication dates, duration, views, likes, and comment
   counts in the table. Open individual videos or download the filtered CSV.
 
-Interpreting the results
-------------------------
+![Overview 1](screenshots/Dashboard_overview1.png)
 
-The charts describe the videos returned by your search. The monthly
-line groups videos by publication month and uses their lifetime view
-counts. To measure views gained during a specific week or month, collect
-dated snapshots and compare the change in views for the same video IDs.
-Use the snapshot date when calculating video age for views per day.
-Missing counts are excluded from the corresponding average and from
-results with a positive minimum for that metric.
+![Overview 2](screenshots/Dashboard_overview2.png)
 
-Troubleshooting
----------------
 
-- ModuleNotFoundError: Run the install command and the failing script
-  with the same Python executable. For googleapiclient, install
-  google-api-python-client.
-- Empty statistics: Regenerate the JSON after adding the video-details
-  request. A search-only response contains titles and other basic metadata.
-- JSON file missing: Run the extractor or upload an existing snapshot.
-- No videos match: Clear the title and channel filters or lower the
-  minimum thresholds.
