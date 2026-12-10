@@ -77,8 +77,8 @@ Dashboard features
 - Review titles, publication dates, duration, views, likes, and comment
   counts in the table. Open individual videos or download the filtered CSV.
 
-![Overview 1](screenshots/Dashboard_overview1.png)
+![Overview 1](Screenshots/Dashboard_overview1.png)
 
-![Overview 2](screenshots/Dashboard_overview2.png)
+![Overview 2](Screenshots/Dashboard_overview2.png)
 
 
