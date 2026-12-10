@@ -1,5 +1,4 @@
-# Test-Repo
-YouTube Content Research Dashboard
+# YouTube Content Research Dashboard
 ==================================
 
 Explore a sample of public YouTube videos for a search term such as
