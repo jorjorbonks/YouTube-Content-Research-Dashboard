@@ -7,30 +7,32 @@ API_KEY = 'get_your_own_key'
 
 youtube = build('youtube', 'v3', developerKey=API_KEY)
 
-request = youtube.search().list(
+response = youtube.search().list(
     part="snippet",
     q="Archery", # Key word to search videos/shorts
     type="video",
     maxResults=50
-)
-response = request.execute()    
-
-comment_response = youtube.commentThreads().list(
-    part="snippet",
-    videoId=video_id,
-    maxResults=100,
-    order="time",
-    textFormat="plainText",
 ).execute()
+
+video_ids = [item["id"]["videoId"] for item in response["items"]]
+
+if video_ids:
+    details = youtube.videos().list(
+        part="contentDetails,statistics",
+        id=",".join(video_ids),
+    ).execute()
+
+    details_by_id = {video["id"]: video for video in details["items"]}
+
+    for item in response["items"]:
+        video = details_by_id.get(item["id"]["videoId"], {})
+        item["contentDetails"] = video.get("contentDetails", {})
+        item["statistics"] = video.get("statistics", {})
+
 
 data_path = Path(__file__).resolve().parent / "youtube_archery.json"
 
 with data_path.open("w", encoding="utf-8") as file:
     json.dump(response, file, ensure_ascii=False, indent=2)
-
-data_path2 = Path(__file__).resolve().parent / "comments.json"
-
-with data_path2.open("w", encoding="utf-8") as file:
-    json.dump(comment_response, file, ensure_ascii=False, indent=2)
 
 print(f"Saved response to {data_path}")
